@@ -177,6 +177,7 @@ h1 em,.h2 em{font-style:normal;color:var(--lime)}
 .win.n2{transform:translate3d(0,-13%,-320px) rotateX(-6deg) scale(.88);opacity:.28;filter:brightness(.45)}
 .win.n3{transform:translate3d(0,-18%,-480px) scale(.82);opacity:0}
 
+/* what is quidquo */ .wq{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px} .wq li{display:grid;grid-template-columns:112px 1fr;gap:14px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:rgba(240,243,232,.03)} .wq b{font:500 11px/1.6 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--lime)} .wq span{font-size:15px;line-height:1.5;color:var(--fg)} @media (max-width:560px){.wq li{grid-template-columns:1fr;gap:4px}}
 /* difference */
 .cm{display:none;flex-direction:column}
 .cm.on{display:flex;animation:cmIn .7s var(--e)}
@@ -341,8 +342,8 @@ h1 em,.h2 em{font-style:normal;color:var(--lime)}
 
 <header>
  <a class="logo" href="#" aria-label="QuidQuo, back to the top" data-go="0"><svg viewBox="0 0 2111 430"><use href="#logoH"/></svg></a>
- <nav class="menu" aria-label="Main"><a data-go="1">The system</a><a data-go="3">Agents</a><a data-go="4">What you get</a><a data-go="5">Platform</a><a data-go="7">Who it is for</a></nav>
- <div class="side"><button class="chap" id="chapBtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Jump to a chapter"><b id="chapN">01</b><span>/09</span><svg class="i" viewBox="0 0 16 16"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button><a class="si" href="mailto:info@quidquo.com">Contact</a><button class="btn go sm" data-req>Request access</button></div>
+ <nav class="menu" aria-label="Main"><a data-go="1">What is QuidQuo</a><a data-go="2">Who it&#8217;s for</a><a data-go="3">The system</a><a data-go="5">Agents</a><a data-go="6">What you get</a><a data-go="7">Platform</a></nav>
+ <div class="side"><button class="chap" id="chapBtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Jump to a chapter"><b id="chapN">01</b><span>/10</span><svg class="i" viewBox="0 0 16 16"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button><a class="si" href="mailto:info@quidquo.com">Contact</a><button class="btn go sm" data-req>Request access</button></div>
 </header>
 <div class="csheet" id="csheet" hidden role="dialog" aria-label="Chapters"><div class="cs-in"><ol id="csList"></ol><button class="btn go" data-req type="button">Request access<svg class="i"><use href="#arr"/></svg></button></div></div>
 <div class="prog" aria-hidden="true"><i id="progI"></i></div>
@@ -364,7 +365,40 @@ h1 em,.h2 em{font-style:normal;color:var(--lime)}
  </div>
 </section>
 
-<!-- 1 system -->
+<!-- 1 what -->
+<section class="sc sl-r" id="what" data-t="What is QuidQuo" style="--n:1">
+ <div class="pin">
+  <div class="panel">
+   <div class="ey r">What is QuidQuo</div>
+   <h2 class="h2 split">Something for something, in the open</h2>
+   <p class="lead r d1">The name comes from <em>quid pro quo</em>, the Latin for something for something. In English the phrase often means a hidden, improper exchange. QuidQuo is built to be the opposite: every exchange given, recorded and confirmed by both sides.</p>
+   <ul class="wq r d2">
+    <li><b>The rule</b><span>Moving a deal forward needs both sides. Moving it back needs one. Nothing is deleted.</span></li>
+    <li><b>The two roles</b><span>Aether is on your side, working only for you. QuidQuo is on both: the shared ground where founders and investors meet, which belongs to neither.</span></li>
+    <li><b>The record</b><span>What you send carries the QuidQuo Seal, so anyone can check who issued it, that it is unchanged and what each claim rests on. It shows the evidence; it never vouches for the venture.</span></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<!-- 2 who -->
+<section class="sc sl-l" id="who" data-t="Who it&#8217;s for" data-steps="3" style="--n:3">
+ <div class="pin">
+  <div class="panel">
+   <div class="ey r">Who it&#8217;s for</div>
+   <h2 class="h2 split">A venture is built by many hands</h2>
+   <p class="lead r d1">Founders carry it. Angels and funds back it. Studios and accelerators bring it up, and family offices and development finance institutions widen what it can reach. Each of them asks different questions of the same venture. QuidQuo builds the case once, to a standard all of them can check, starting with the people who carry the raise.</p>
+   <div class="chips r d2" id="whoC"><button class="on" data-i="0">Founders</button><button data-i="1">Portfolios</button><button data-i="2">Programmes</button></div>
+   <div class="card lum r d3">
+    <article class="wc on"><div class="k">One venture</div><h3>Founders</h3><p>You have the venture and not the team. The agentic team gives you the operating capability a raise needs, without hiring for it.</p></article>
+    <article class="wc"><div class="k">Many, separate</div><h3>Portfolios and venture arms</h3><p>Every venture gets its own Aether, its own agents and its own record, never averaged into a score that hides the one in trouble.</p></article>
+    <article class="wc"><div class="k">A cohort</div><h3>Ecosystem programmes</h3><p>Put the same standard of investment case behind every company in a cohort, and see which of them are actually ready.</p></article>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 3 system -->
 <section class="sc sl-r" id="system" data-t="The system" data-steps="7" style="--n:7">
  <div class="pin">
   <div class="panel">
@@ -448,7 +482,7 @@ h1 em,.h2 em{font-style:normal;color:var(--lime)}
 </section>
 
 <!-- 6 difference -->
-<section class="sc sl-l" id="difference" data-t="Difference" data-steps="3" style="--n:3">
+<section class="sc sl-l" id="difference" data-t="Differences" data-steps="3" style="--n:3">
  <div class="pin">
   <div class="panel">
    <div class="ey r">The difference</div>
@@ -474,22 +508,6 @@ h1 em,.h2 em{font-style:normal;color:var(--lime)}
      <input type="range" min="0" max="100" value="50" aria-label="Compare before and after: an honest read on readiness"><span class="hd"></span></div>
     <h3>An honest read on readiness</h3><p>Every tool helps you send the deck. Assessment tells you when it should not go out yet, with the evidence behind every score.</p><div class="tag">Computed, not negotiated</div>
    </article>
-   </div>
-  </div>
- </div>
-</section>
-
-<!-- 7 who -->
-<section class="sc sl-l" id="who" data-t="Who it is for" data-steps="3" style="--n:3">
- <div class="pin">
-  <div class="panel">
-   <div class="ey r">Who it is for</div>
-   <h2 class="h2 split">Built for the people who carry the raise</h2>
-   <div class="chips r d1" id="whoC"><button class="on" data-i="0">Founders</button><button data-i="1">Portfolios</button><button data-i="2">Programmes</button></div>
-   <div class="card lum r d2">
-    <article class="wc on"><div class="k">One venture</div><h3>Founders</h3><p>You have the venture and not the team. The agentic team gives you the operating capability a raise needs, without hiring for it.</p></article>
-    <article class="wc"><div class="k">Many, separate</div><h3>Portfolios and venture arms</h3><p>Every venture gets its own Aether, its own agents and its own record, never averaged into a score that hides the one in trouble.</p></article>
-    <article class="wc"><div class="k">A cohort</div><h3>Ecosystem programmes</h3><p>Put the same standard of investment case behind every company in a cohort, and see which of them are actually ready.</p></article>
    </div>
   </div>
  </div>
@@ -600,7 +618,7 @@ function measure(){VH=innerHeight;stack=STACKQ.matches;SECS.forEach(s=>{const r=
 const crail=$('#crail');SECS.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.innerHTML='<span>'+s.t+'</span><i></i>';b.setAttribute('aria-label','Go to '+s.t);b.addEventListener('click',()=>goTo(i));crail.appendChild(b);s.rb=b;});
 const blocked=()=>!document.getElementById('modal').hidden||!document.getElementById('csheet').hidden;
 /* ---- stop-to-stop navigation: every gesture moves exactly one stop, and each stop is a resting state of the scene ---- */
-const REST={1:.5,2:.5,3:.72,4:.78,5:.5,6:.5,7:.78};
+const REST={2:.78,3:.5,4:.5,5:.72,6:.78,7:.5,8:.5};
 let STOPS=[],si=0,anim=null;
 function buildStops(){measure();STOPS=[];const max=Math.max(0,document.documentElement.scrollHeight-innerHeight);
  SECS.forEach((s,i)=>{const L=s.h-s.ph;const add=(p,step)=>STOPS.push({y:Math.min(max,Math.round(s.top+p*L)),i,step});
@@ -653,23 +671,23 @@ function stepper(si,rail,card,bar,items,fill){const lis=items.map((it,i)=>{const
   if(rail.scrollWidth>rail.clientWidth+4)rail.scrollTo({left:lis[i].offsetLeft-24,behavior:'smooth'});
   bar.style.transform='scaleX('+((i+1)/items.length)+')';swap(card,sw=>fill(sw,i),first);}};}
 const W={};
-W[1]=stepper(1,$('#sysRail'),$('#sysCard'),$('#sysBar i'),SYS.map(x=>x[0]),(sw,i)=>{sw.querySelector('.pn').textContent='Step 0'+(i+1)+' of 07';sw.querySelector('h3').textContent=SYS[i][0];sw.querySelector('p').textContent=SYS[i][1];});
-W[3]=stepper(3,$('#teamRail'),$('#teamCard'),$('#teamBar i'),TEAM.map(x=>x[1]),(sw,i)=>{sw.querySelector('.pn').textContent=TEAM[i][2];sw.querySelector('h3').textContent=TEAM[i][1];sw.querySelector('p').textContent=TEAM[i][3];});
-W[4]=stepper(4,$('#jrRail'),$('#jrCard'),$('#jrBar i'),STS,(sw,i)=>{sw.querySelector('.pn').textContent='Output 0'+(i+1)+' of 07';sw.querySelector('h3').textContent=ST[i][0];sw.querySelector('p').textContent=ST[i][1];sw.querySelector('.art').textContent=ST[i][2];});
-const traits=$$('#traits li');traits.forEach((l,i)=>l.addEventListener('click',()=>goTo(2,i)));
-W[2]={set(i){traits.forEach((l,k)=>l.classList.toggle('on',k===i));}};
+W[3]=stepper(3,$('#sysRail'),$('#sysCard'),$('#sysBar i'),SYS.map(x=>x[0]),(sw,i)=>{sw.querySelector('.pn').textContent='Step 0'+(i+1)+' of 07';sw.querySelector('h3').textContent=SYS[i][0];sw.querySelector('p').textContent=SYS[i][1];});
+W[5]=stepper(5,$('#teamRail'),$('#teamCard'),$('#teamBar i'),TEAM.map(x=>x[1]),(sw,i)=>{sw.querySelector('.pn').textContent=TEAM[i][2];sw.querySelector('h3').textContent=TEAM[i][1];sw.querySelector('p').textContent=TEAM[i][3];});
+W[6]=stepper(6,$('#jrRail'),$('#jrCard'),$('#jrBar i'),STS,(sw,i)=>{sw.querySelector('.pn').textContent='Output 0'+(i+1)+' of 07';sw.querySelector('h3').textContent=ST[i][0];sw.querySelector('p').textContent=ST[i][1];sw.querySelector('.art').textContent=ST[i][2];});
+const traits=$$('#traits li');traits.forEach((l,i)=>l.addEventListener('click',()=>goTo(4,i)));
+W[4]={set(i){traits.forEach((l,k)=>l.classList.toggle('on',k===i));}};
 function oneAt(si,chips,items){$$('button',chips).forEach(b=>b.addEventListener('click',()=>goTo(si,+b.dataset.i)));let ci=-1;
  return {set(i){if(i===ci)return;ci=i;$$('button',chips).forEach((b,k)=>b.classList.toggle('on',k===i));items.forEach((c,k)=>c.classList.toggle('on',k===i));}};}
-W[6]=oneAt(6,$('#cmpC'),$$('.cm'));W[7]=oneAt(7,$('#whoC'),$$('.wc'));
+W[8]=oneAt(8,$('#cmpC'),$$('.cm'));W[2]=oneAt(2,$('#whoC'),$$('.wc'));
 /* compare sliders */
 $$('.sl').forEach(sl=>{const inp=sl.querySelector('input');const upd=()=>sl.style.setProperty('--p',inp.value+'%');inp.addEventListener('input',()=>{sl.dataset.t='1';upd();});upd();});
 /* platform deck */
 const deck=$('#deck'),ptabs=$('#ptabs'),pinfo=$('#pinfo');
 const wins=TOUR.map((T,i)=>{const w=document.createElement('div');w.className='win n'+Math.min(3,i+(i?0:0));w.innerHTML='<div class="wbar"><i></i><i></i><i></i><span>app.quidquo.com/'+T.u+'</span></div><div class="scr">'+T.f.map((f,k)=>'<img alt="'+(k?'':'QuidQuo '+T.k+' screen, sample venture')+'" src="'+IMG['pf_'+f]+'" class="'+(k?'':'v')+'" loading="lazy" decoding="async">').join('')+'<span class="scan"></span></div>';deck.appendChild(w);return w;});
-const tabs=TOUR.map((T,i)=>{const b=document.createElement('button');b.type='button';b.className='ptab';b.setAttribute('role','tab');b.innerHTML='<i>0'+(i+1)+'</i>'+T.k+'<span class="bar"></span>';b.addEventListener('click',()=>goTo(5,i));ptabs.appendChild(b);return b;});
+const tabs=TOUR.map((T,i)=>{const b=document.createElement('button');b.type='button';b.className='ptab';b.setAttribute('role','tab');b.innerHTML='<i>0'+(i+1)+'</i>'+T.k+'<span class="bar"></span>';b.addEventListener('click',()=>goTo(7,i));ptabs.appendChild(b);return b;});
 let pfI=-1,pfT=null,pfF=0;
 function pfCycle(){clearInterval(pfT);if(RM)return;pfF=0;pfT=setInterval(()=>{const w=wins[pfI];if(!w||!w.classList.contains('cur'))return;const im=$$('img',w);im[pfF].classList.remove('v');pfF=(pfF+1)%im.length;im[pfF].classList.add('v');},2800);}
-W[5]={set(i){if(i===pfI)return;const first=pfI<0;pfI=i;wins.forEach((w,k)=>{w.className='win '+(k<i?'past':k===i?'cur':'n'+Math.min(3,k-i));w.style.zIndex=10-Math.abs(k-i);});
+W[7]={set(i){if(i===pfI)return;const first=pfI<0;pfI=i;wins.forEach((w,k)=>{w.className='win '+(k<i?'past':k===i?'cur':'n'+Math.min(3,k-i));w.style.zIndex=10-Math.abs(k-i);});
  tabs.forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-selected',k===i);const br=b.querySelector('.bar');br.style.transition='none';br.style.transform='scaleX(0)';if(k===i&&!RM)requestAnimationFrame(()=>requestAnimationFrame(()=>{br.style.transition='transform 8.4s linear';br.style.transform='scaleX(1)';}));});
  const T=TOUR[i];swap(pinfo,sw=>{sw.innerHTML='<h3>'+T.h+'</h3><p>'+T.p+'</p><ul class="chk">'+T.c.map(x=>'<li>'+x+'</li>').join('')+'</ul><p class="sample">Sample venture shown</p>';},first);pfCycle();}};
 /* deck tilt follows the pointer */
@@ -907,7 +925,7 @@ const G={ok:false};
  /* labels */
  const labs=$('#labs');G.labs={};
  ['aether',...ORDER].forEach(k=>{const el=document.createElement('div');el.className='lab'+(k==='aether'?' ae':'');el.innerHTML=NAMES[k]+'<span class="tt"><b>'+NAMES[k]+'</b>'+TIPS[k]+'</span>';labs.appendChild(el);
-  el.addEventListener('click',()=>{const i=TEAM.findIndex(t=>t[0]===k);goTo(3,i<0?6:i);});G.labs[k]={el,v:0};});
+  el.addEventListener('click',()=>{const i=TEAM.findIndex(t=>t[0]===k);goTo(5,i<0?6:i);});G.labs[k]={el,v:0};});
  G.tokTag=document.createElement('div');G.tokTag.className='ptag big';G.tokTag.innerHTML='<i>01</i><span>Idea</span>';labs.appendChild(G.tokTag);
  G.pmark=document.createElement('div');G.pmark.className='pmark';G.pmark.innerHTML='<svg viewBox="0 0 424.1 429.98"><use href="#mark"/></svg>';
  G.jTags=G.SLP.map((p,i)=>{const el=document.createElement('div');el.className='ptag';el.innerHTML='<i>0'+(i+1)+'</i><span>'+STS[i]+'</span>';labs.appendChild(el);return el;});
@@ -954,7 +972,7 @@ const G={ok:false};
    pad.material.userData.o=.3+Math.sin(t*2)*.1;}
   for(const [m,gr] of FADEX){m.opacity=m.userData.o*(gr===stairs?S.stairs:S.portal);}
   /* particles */
-  parts.visible=S.parts>.02&&G.act>=5&&G.act<=7;if(parts.visible){G.pMat.uniforms.uA.value=S.parts;G.pMat.uniforms.uM.value=S.pm;G.pMat.uniforms.uT.value=t;parts.quaternion.copy(cam.quaternion);
+  parts.visible=S.parts>.02&&G.act>=7&&G.act<=8;if(parts.visible){G.pMat.uniforms.uA.value=S.parts;G.pMat.uniforms.uM.value=S.pm;G.pMat.uniforms.uT.value=t;parts.quaternion.copy(cam.quaternion);
    const b1=clamp(1-Math.abs(S.pm-1)*1.6);G.pCore.material.opacity=S.parts*b1*.45;G.pCore.scale.setScalar(3.2+Math.sin(t*2)*.2);G.pRing.material.opacity=S.parts*clamp(1-S.pm*1.6)*.4;G.pRing.scale.setScalar(1.38);}
   /* minis */
   minis.forEach((m,i)=>{let s=0,x=0,z=0;const w=S.who;
@@ -981,20 +999,21 @@ const TEAMK=TEAM.map(t=>t[0]);
 const JOINHL=['aether','assessment','staffing','build',['dealflow','dealterms','investorrel']];const JLI=$$('.jrail li');
 const F=[
  p=>({tx:0,ty:1.1,tz:0,yaw:.35+p*.55,el:lerp(.8,.52,p),dist:lerp(16.5,13.5,p),syn:.25}),
+ p=>({tx:0,ty:1,tz:0,yaw:-.25+p*.3,el:.62,dist:15.5,isl:1,syn:.7}),
+ p=>{const s=Math.min(2.999,p*3),i=Math.floor(s),fr=s-i;const who=clamp(i-1+ss(0,.55,fr),0,2);return {tx:0,ty:0,tz:0,yaw:3.6+p*.3,el:lerp(.8,1.0,who/2),dist:lerp(14,19,who/2),who,isl:1,syn:.1};},
  p=>{const t=p;const P=G.ok?G.rc.getPointAt(clamp(t)):{x:0,y:0,z:0};return {tx:P.x,ty:P.y+.55,tz:P.z,yaw:G.ok?G.routeAz(t)+.25:0,el:.4,dist:7.6,route:t,tokA:1,lab:0,syn:.1};},
  p=>{const s=p*3;return {tx:0,ty:G.ok?G.aTop.y-.1:2.4,tz:0,yaw:5.9+p*.9-Math.PI*2,el:.16,dist:lerp(6.8,5.6,p),labA:1,halo:bump(s,0)*1.1,core:bump(s,1)*1.1,orbit:clamp((s-1.7)*1.4),syn:.15+clamp((s-1.8)*1.3)*.85,lab:0};},
  p=>{const s=Math.min(6.999,p*7),i=Math.floor(s),fr=s-i,e=ss(0,.42,fr);const A=teamCam(TEAMK[Math.max(0,i-1)]),B=teamCam(TEAMK[i]);const o={lab:1,syn:.2};for(const k in B)o[k]=lerp(A[k],B[k],i?e:1);return o;},
  p=>{const s=Math.min(6.999,p*7),i=Math.floor(s),fr=s-i;const js=i===0?0:(i-1)+ss(0,.5,fr);const P=G.ok?G.stairPos(js):{x:0,y:0,z:0};const z=ss(4.4,5.2,js),Y=G.ok?G.TY:[1.3,.46];return {tx:P.x*.94,ty:lerp(P.y+.15,Y[0]+3*Y[1],z),tz:P.z*.94,yaw:(G.ok?G.bAz:1.4)-.9+js*.06,el:.46,dist:lerp(6.6,9.4,z),stairs:1,js,isl:.6,syn:.08};},
  p=>({tx:0,ty:0,tz:0,yaw:1.6+p*1.1,el:1.12,dist:15.5,isl:.4,syn:.1}),
  p=>({tx:0,ty:2.7,tz:0,yaw:2.9+p*.5,el:.08,dist:9.5,isl:.04,parts:1,pm:ss(.2,.46,p)+ss(.54,.8,p),syn:0}),
- p=>{const s=Math.min(2.999,p*3),i=Math.floor(s),fr=s-i;const who=clamp(i-1+ss(0,.55,fr),0,2);return {tx:0,ty:0,tz:0,yaw:3.6+p*.3,el:lerp(.8,1.0,who/2),dist:lerp(14,19,who/2),who,isl:1,syn:.1};},
  p=>({tx:0,ty:.7,tz:0,yaw:Math.PI*2+.3+p*.25,el:lerp(.62,.74,p),dist:lerp(16.5,14.5,p),isl:1,syn:.85,labOn:1})
 ];
 function state(i,p){const o=Object.assign({},D,F[i](p));
  if(stack){o.ox=0;const pr=SECS[i].pr,nav=58,top=pr?pr.top:VH*.55,free=Math.max(140,top-nav),cy=nav+free/2;
-  o.oy=i===5?.12:clamp(.5-cy/VH,0,.32);if(i===8)o.dist*=1.2;
-  o.dist*=Math.min(2.5,clamp(1.05/Math.max(.3,innerWidth/innerHeight)*.82,1,1.85)*(i===5?1:clamp(VH*.5/free,1,1.6)));}
- else{o.ox=.19*SECS[i].side;if(i===5)o.ox=.22;o.oy=0;}
+  o.oy=i===7?.12:clamp(.5-cy/VH,0,.32);if(i===9)o.dist*=1.2;
+  o.dist*=Math.min(2.5,clamp(1.05/Math.max(.3,innerWidth/innerHeight)*.82,1,1.85)*(i===7?1:clamp(VH*.5/free,1,1.6)));}
+ else{o.ox=.19*SECS[i].side;if(i===7)o.ox=.22;o.oy=0;}
  return o;}
 
 /* ---------------- loop ---------------- */
@@ -1018,7 +1037,7 @@ function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;const t=(now
  const act=b>.5&&i<NS-1?i+1:i,ap=act===i?p:0;
  if(++fc%20===0)measurePanel(SECS[act]);const k=RM?1:1-Math.exp(-dt*5);for(const key of KEYS)cur[key]+=(S[key]-cur[key])*k;cur.vel=vel;
  /* chapter DOM */
- if(act!==active){active=act;SECS.forEach((x,j)=>{x.rb.classList.toggle('on',j===act);x.rb.classList.toggle('done',j<act);});$('#chapN').textContent='0'+(act+1);csBtns.forEach((b,j)=>b.classList.toggle('on',j===act));menuA.forEach(a=>a.classList.toggle('on',+a.dataset.go===act||(+a.dataset.go===3&&act===2)));}
+ if(act!==active){active=act;SECS.forEach((x,j)=>{x.rb.classList.toggle('on',j===act);x.rb.classList.toggle('done',j<act);});$('#chapN').textContent='0'+(act+1);csBtns.forEach((b,j)=>b.classList.toggle('on',j===act));menuA.forEach(a=>a.classList.toggle('on',+a.dataset.go===act||(+a.dataset.go===5&&act===4)));}
  SECS.forEach((x,j)=>{const on=j===i||(j===i+1&&b>.08);if(x._on!==on){x._on=on;x.pin.classList.toggle('on',on);}});
  SECS.forEach((x,j)=>{if(W[j]&&(j===i||j===i+1)){const pp=j===i?p:0;const st=Math.min(x.n-1,Math.floor(pp*x.n));W[j].set(st);}});
  const tot=(document.documentElement.scrollHeight-innerHeight)||1;$('#crFill').style.transform='scaleY('+clamp(y/tot)+')';$('#progI').style.transform='scaleX('+clamp(y/tot)+')';
@@ -1028,8 +1047,8 @@ function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;const t=(now
   c.position.set(cur.tx+cur.dist*Math.sin(yaw)*Math.cos(el),cur.ty+cur.dist*Math.sin(el),cur.tz+cur.dist*Math.cos(yaw)*Math.cos(el));
   camT.set(cur.tx,cur.ty,cur.tz);c.lookAt(camT);
   c.setViewOffset(GW,GH,-cur.ox*GW,cur.oy*GH,GW,GH);
-  let hl=null;if(act===8){const ji=Math.floor(t/2.2)%5;hl=JOINHL[ji];if(ji!==window._ji){window._ji=ji;JLI.forEach((l,k)=>l.classList.toggle('on',k===ji));}}else if(act===3){const st=Math.min(6,Math.floor(ap*7));hl=TEAMK[st]==='more'?'all4':TEAMK[st];}else if(act===2)hl='aether';
-  else if(act===1){const st=Math.min(6,Math.floor(ap*7));hl=['identity','assessment','staffing','build','dealflow','dealterms','investorrel'][st];}
+  let hl=null;if(act===9){const ji=Math.floor(t/2.2)%5;hl=JOINHL[ji];if(ji!==window._ji){window._ji=ji;JLI.forEach((l,k)=>l.classList.toggle('on',k===ji));}}else if(act===5){const st=Math.min(6,Math.floor(ap*7));hl=TEAMK[st]==='more'?'all4':TEAMK[st];}else if(act===4)hl='aether';
+  else if(act===3){const st=Math.min(6,Math.floor(ap*7));hl=['identity','assessment','staffing','build','dealflow','dealterms','investorrel'][st];}
   G.act=act;G.update(cur,t,dt,hl);
   G.r.render(G.scene,c);
   /* labels */
